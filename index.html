@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dip Kunwar | CET138 Full Stack Development ePortfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/demos.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="brand" href="#top">
+        <span class="brand-badge">CET138</span>
+        <span>Dip Kunwar &bull; Full Stack ePortfolio</span>
+      </a>
+      <nav aria-label="Primary Portfolio Sections">
+        <ul class="nav-links">
+          <li><a href="#fullstack">1. Full Stack</a></li>
+          <li><a href="#html">2. HTML</a></li>
+          <li><a href="#css">3. CSS</a></li>
+          <li><a href="#bootstrap">4. Bootstrap</a></li>
+          <li><a href="#javascript">5. JavaScript</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark theme"
+        aria-pressed="false">
+        <span aria-hidden="true">☾</span>
+        <span class="theme-toggle-label">Night mode</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section id="top" class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">CET138 Full Stack Development &bull; Assignment 1</span>
+        <h1>Junior Full Stack Developer Technical ePortfolio</h1>
+        <p>
+          An interactive showcase demonstrating core architectural concepts and working front-end
+          implementations across Full Stack Web Architecture, Semantic HTML5, Modern CSS3,
+          Bootstrap 5, and ES6+ JavaScript.
+        </p>
+        <div class="hero-actions">
+          <a href="#fullstack" class="btn btn-primary">Explore All 5 Sections</a>
+          <a href="#stack-layer-explorer" class="btn btn-outline-light">Explore Stack Layers</a>
+        </div>
+        <div class="hero-highlights" aria-label="Portfolio highlights">
+          <span><strong>05</strong> learning topics</span>
+          <span><strong>05</strong> standalone demos</span>
+          <span><strong>∞</strong> things to build</span>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Candidate Summary">
+        <h2>Portfolio Metadata</h2>
+        <ul class="meta-list">
+          <li><span class="meta-label">Candidate</span><span class="meta-value">Dip Kunwar</span></li>
+          <li><span class="meta-label">Programme</span><span class="meta-value">BSc.IT (University of Sunderland)</span>
+          </li>
+          <li><span class="meta-label">Institution</span><span class="meta-value">ISMT College</span></li>
+          <li><span class="meta-label">Module</span><span class="meta-value">CET138 Full Stack Development</span></li>
+          <li><span class="meta-label">Core Stack</span><span class="meta-value">HTML5, CSS3, Bootstrap 5, JS</span>
+          </li>
+        </ul>
+        <div class="challenge-card">
+          <div>
+            <span class="challenge-label">Tiny brain break</span>
+            <p id="challenge-prompt" aria-live="polite">Which layer remembers your data after you close the browser?</p>
+          </div>
+          <button id="challenge-button" class="challenge-button" type="button">Reveal answer <span
+              aria-hidden="true">↗</span></button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Main 5 Required Portfolio Sections -->
+  <main id="main-content" class="container">
+    <!-- SECTION 1: WHAT IS FULL STACK DEVELOPMENT? -->
+    <section id="fullstack" class="topic-section">
+      <div class="section-header">
+        <div>
+          <span class="section-number">Section 01 of 05</span>
+          <h2>What is Full Stack Development?</h2>
+        </div>
+        <a href="#stack-layer-explorer" class="btn btn-secondary">Explore the Stack Layers &rarr;</a>
+      </div>
+
+      <div class="two-col">
+        <div class="concept-block">
+          <h3>End-to-End Web Application Engineering</h3>
+          <p>
+            <strong>Full stack development</strong> refers to the practice of designing, building,
+            testing, and deploying both the <strong>client-side (frontend)</strong> and
+            <strong>server-side (backend)</strong> layers of a web application, along with its
+            underlying <strong>database</strong> and network APIs. Rather than working in isolation on
+            visual presentation or server logic alone, a full stack developer understands how user
+            interactions travel across the HTTP request-response lifecycle.
+          </p>
+          <ul class="key-points">
+            <li><strong>Frontend (Presentation Layer):</strong> Built with HTML, CSS, and JavaScript to render
+              accessible interfaces, manage local UI state, and communicate with APIs.</li>
+            <li><strong>Backend (Application Layer):</strong> Server runtimes (such as Node.js, Python, or PHP) that
+              enforce business rules, authenticate users, and validate payloads.</li>
+            <li><strong>Database (Persistence Layer):</strong> Relational (PostgreSQL, MySQL, SQLite) or document
+              databases (MongoDB) that store and query application data reliably.</li>
+            <li><strong>APIs &amp; DevOps:</strong> RESTful/JSON contracts, Git version control, environment
+              configuration, and cloud deployment pipelines.</li>
+          </ul>
+        </div>
+
+        <div class="demo-box" id="stack-layer-explorer">
+          <div class="demo-toolbar">
+            <h3>Interactive Stack Layer Explorer</h3>
+            <span class="demo-tag">Live Demo</span>
+          </div>
+          <p class="demo-copy demo-copy-small demo-copy-tight">
+            Select each layer below to inspect its responsibility and sample code in a full stack request:
+          </p>
+
+          <div class="stack-tabs" role="tablist" aria-label="Full Stack Layers">
+            <button type="button" class="stack-btn active" role="tab" aria-selected="true" tabindex="0"
+              data-layer="client">1. Client</button>
+            <button type="button" class="stack-btn" role="tab" aria-selected="false" tabindex="-1" data-layer="api">2.
+              HTTP API</button>
+            <button type="button" class="stack-btn" role="tab" aria-selected="false" tabindex="-1"
+              data-layer="server">3. Server</button>
+            <button type="button" class="stack-btn" role="tab" aria-selected="false" tabindex="-1"
+              data-layer="database">4. Database</button>
+          </div>
+
+          <div class="stack-detail-card" role="tabpanel" tabindex="0">
+            <h4 id="stack-title">1. Presentation Layer (Client / Frontend)</h4>
+            <p id="stack-desc">
+              Runs inside the user's browser using HTML, CSS, Bootstrap, and JavaScript. It renders
+              the interface, validates user inputs, and sends asynchronous HTTP requests (fetch/JSON)
+              to the backend API.
+            </p>
+            <pre class="code-snippet"><code id="stack-code">// Client sends a POST request to create a resource
+const response = await fetch('/api/projects', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({ title: 'Portfolio App', stack: 'Full Stack' })
+});</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: HTML -->
+    <section id="html" class="topic-section">
+      <div class="section-header">
+        <div>
+          <span class="section-number">Section 02 of 05</span>
+          <h2>HTML (HyperText Markup Language)</h2>
+        </div>
+        <a href="demos/html-demo.html" class="btn btn-primary">Open Working HTML5 Demo &rarr;</a>
+      </div>
+
+      <div class="two-col">
+        <div class="concept-block">
+          <h3>Semantic Structure, Accessibility &amp; Native Forms</h3>
+          <p>
+            <strong>HTML5</strong> forms the structural skeleton of every web application. It defines
+            the meaning and hierarchy of content inside the Document Object Model (DOM) rather than
+            its visual styling. Writing clean semantic markup improves screen-reader accessibility
+            (WCAG), search engine indexing (SEO), and long-term maintainability.
+          </p>
+          <ul class="key-points">
+            <li><strong>Landmark Elements:</strong> Using <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>,
+              <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, and
+              <code>&lt;footer&gt;</code> communicates page structure clearly.</li>
+            <li><strong>Accessible Forms:</strong> Pairing <code>&lt;label for="..."&gt;</code> with matching input
+              <code>id</code> attributes and <code>&lt;fieldset&gt;</code> groupings supports assistive technologies.
+            </li>
+            <li><strong>Native Constraint Validation:</strong> Attributes such as <code>required</code>,
+              <code>type="email"</code>, <code>type="url"</code>, and <code>minlength</code> enforce client-side
+              validation before JavaScript even executes.</li>
+          </ul>
+        </div>
+
+        <div class="demo-box">
+          <div class="demo-toolbar">
+            <h3>Semantic Markup &amp; Form Architecture</h3>
+            <span class="demo-tag">Working Example</span>
+          </div>
+          <p class="demo-copy demo-copy-small">
+            The linked standalone demonstration implements a semantic applicant form with native HTML5
+            validation and a zero-JavaScript <code>&lt;details&gt;</code> disclosure element:
+          </p>
+          <pre class="code-snippet"><code>&lt;form&gt;
+  &lt;fieldset&gt;
+    &lt;legend&gt;Applicant Details&lt;/legend&gt;
+    &lt;label for="email"&gt;Email Address *&lt;/label&gt;
+    &lt;input id="email" type="email" required /&gt;
+  &lt;/fieldset&gt;
+  &lt;button type="submit"&gt;Validate &amp;amp; Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+          <div class="demo-spaced">
+            <a href="demos/html-demo.html" class="btn btn-secondary">Launch Live HTML5 Form Demo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: CSS -->
+    <section id="css" class="topic-section">
+      <div class="section-header">
+        <div>
+          <span class="section-number">Section 03 of 05</span>
+          <h2>CSS (Cascading Style Sheets)</h2>
+        </div>
+        <a href="demos/css-demo.html" class="btn btn-primary">Open Working CSS3 Demo &rarr;</a>
+      </div>
+
+      <div class="two-col">
+        <div class="concept-block">
+          <h3>Responsive Layouts, Cascade &amp; Design Tokens</h3>
+          <p>
+            <strong>CSS3</strong> controls visual presentation, typography, spacing, responsiveness,
+            and micro-interactions across devices. By separating presentation from HTML structure,
+            a single stylesheet can adapt an interface seamlessly from mobile phones to widescreen
+            monitors.
+          </p>
+          <ul class="key-points">
+            <li><strong>Box Model &amp; Custom Properties:</strong> Applying <code>box-sizing: border-box</code> and CSS
+              variables (<code>--accent</code>, <code>--radius-md</code>) keeps spacing predictable and theming
+              maintainable.</li>
+            <li><strong>Flexbox &amp; CSS Grid:</strong> Flexbox aligns one-dimensional component rows/columns, while
+              CSS Grid orchestrates two-dimensional page and card layouts.</li>
+            <li><strong>Responsive Fluidity:</strong> Combining relative units (<code>rem</code>, <code>%</code>,
+              <code>clamp()</code>) with media queries prevents horizontal overflow on smaller viewports.</li>
+          </ul>
+        </div>
+
+        <div class="demo-box">
+          <div class="demo-toolbar">
+            <h3>Interactive CSS Layout &amp; Theme Switcher</h3>
+            <span class="demo-tag">Live Demo</span>
+          </div>
+          <div class="css-controls">
+            <button id="toggle-layout-btn" type="button" class="btn btn-secondary">
+              Switch to Flex Column Stack
+            </button>
+            <button id="toggle-theme-btn" type="button" class="btn btn-secondary">
+              Switch to Dark Surface
+            </button>
+          </div>
+          <div id="css-preview-grid" class="css-preview-grid">
+            <div class="css-card-item">Card 01<br /><small>Grid / Flex Item</small></div>
+            <div class="css-card-item">Card 02<br /><small>CSS Variables</small></div>
+            <div class="css-card-item">Card 03<br /><small>Smooth Transition</small></div>
+          </div>
+          <p id="css-state-label" class="demo-label-inline demo-state-label">
+            Active CSS: display: grid; grid-template-columns: repeat(3, 1fr) | Light Card Tokens
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: BOOTSTRAP FRAMEWORK -->
+    <section id="bootstrap" class="topic-section">
+      <div class="section-header">
+        <div>
+          <span class="section-number">Section 04 of 05</span>
+          <h2>Bootstrap Framework</h2>
+        </div>
+        <a href="demos/bootstrap-demo.html" class="btn btn-primary">Open Working Bootstrap 5 Demo &rarr;</a>
+      </div>
+
+      <div class="two-col">
+        <div class="concept-block">
+          <h3>Component-Driven Rapid UI Engineering</h3>
+          <p>
+            <strong>Bootstrap 5</strong> is an open-source front-end CSS and JavaScript framework
+            designed for mobile-first, responsive web development. In full stack workflows,
+            Bootstrap speeds up dashboard and MVP delivery by providing standardized grid breakpoints,
+            utility classes, and accessible interactive components out of the box.
+          </p>
+          <ul class="key-points">
+            <li><strong>12-Column Responsive Grid:</strong> Uses <code>.container</code>, <code>.row</code>, and
+              responsive column classes (<code>.col-12 .col-md-6 .col-lg-4</code>) built on Flexbox.</li>
+            <li><strong>Utility-First Helpers:</strong> Spacing (<code>p-4</code>, <code>my-5</code>), typography,
+              colour tokens, and flex helpers minimise custom CSS boilerplate.</li>
+            <li><strong>Declarative JS Components:</strong> Modals, collapsible navbars, alerts, and accordions operate
+              via HTML <code>data-bs-*</code> attributes without jQuery.</li>
+          </ul>
+        </div>
+
+        <div class="demo-box">
+          <div class="demo-toolbar">
+            <h3>Bootstrap 5.3 Grid &amp; Modal Preview</h3>
+            <span class="demo-tag">Working Example</span>
+          </div>
+          <p class="demo-copy demo-copy-small">
+            Open the dedicated Bootstrap 5 demonstration page to test a responsive collapsing navbar,
+            12-column breakpoint cards, an interactive accordion, and a live modal dialog:
+          </p>
+          <pre class="code-snippet"><code>&lt;div class="row g-4"&gt;
+  &lt;div class="col-12 col-md-6 col-lg-4"&gt;
+    &lt;div class="card h-100 shadow-sm"&gt;...&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+          <div class="demo-spaced">
+            <a href="demos/bootstrap-demo.html" class="btn btn-secondary">Launch Bootstrap 5 Demo Page</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: JAVASCRIPT -->
+    <section id="javascript" class="topic-section">
+      <div class="section-header">
+        <div>
+          <span class="section-number">Section 05 of 05</span>
+          <h2>JavaScript (ES6+ Client Interactivity)</h2>
+        </div>
+        <a href="demos/javascript-demo.html" class="btn btn-primary">Open Full JS Filter &amp; Async Demo &rarr;</a>
+        <a href="demos/playground.html" class="btn btn-secondary">Open HTML/CSS/JS Playground &rarr;</a>
+      </div>
+
+      <div class="two-col">
+        <div class="concept-block">
+          <h3>Dynamic DOM Manipulation, Events &amp; Asynchronous State</h3>
+          <p>
+            <strong>JavaScript</strong> transforms static HTML and CSS pages into interactive web
+            applications. Running in the browser's event-driven runtime, modern ES6+ JavaScript
+            listens for user actions, updates application state, manipulates the DOM dynamically, and
+            communicates asynchronously with backend REST APIs via <code>fetch()</code> and JSON.
+          </p>
+          <ul class="key-points">
+            <li><strong>DOM &amp; Event Handling:</strong> Selecting nodes, listening to <code>submit</code>,
+              <code>input</code>, and <code>click</code> events, and updating elements without full-page reloads.</li>
+            <li><strong>State &amp; Array Transformations:</strong> Managing structured client state with
+              <code>.filter()</code>, <code>.map()</code>, and immutable updates.</li>
+            <li><strong>Asynchronous Execution:</strong> Using Promises and <code>async/await</code> to fetch remote
+              data cleanly without blocking the main UI thread.</li>
+          </ul>
+        </div>
+
+        <div class="demo-box">
+          <div class="demo-toolbar">
+            <h3>Interactive Sprint Task Tracker</h3>
+            <span class="demo-tag">Live JS State</span>
+          </div>
+
+          <form id="js-task-form" class="js-input-row">
+            <input id="js-task-input" type="text" placeholder="Add a learning milestone..." required />
+            <select id="js-task-category" aria-label="Technology category">
+              <option value="Full Stack">Full Stack</option>
+              <option value="HTML">HTML</option>
+              <option value="CSS">CSS</option>
+              <option value="Bootstrap">Bootstrap</option>
+              <option value="JavaScript">JavaScript</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Add</button>
+          </form>
+
+          <ul id="js-task-list" class="task-list"></ul>
+          <div class="task-progress" role="progressbar" aria-label="Learning milestones completed" aria-valuemin="0"
+            aria-valuemax="100" aria-valuenow="0">
+            <span id="task-progress-bar"></span>
+          </div>
+          <p id="js-task-counter" class="demo-label-inline demo-task-counter"></p>
+          <p id="task-feedback" class="task-feedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      <strong>Dip Kunwar</strong> &bull; BSc.IT (ISMT College / University of Sunderland) &bull;
+      CET138 Full Stack Development Assignment 1
+    </p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

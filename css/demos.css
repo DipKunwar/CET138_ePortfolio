@@ -1,0 +1,326 @@
+.demo-copy {
+  color: var(--text-secondary);
+}
+
+.demo-copy-wide {
+  max-width: 75ch;
+}
+
+.demo-copy-medium {
+  max-width: 72ch;
+}
+
+.demo-copy-small {
+  font-size: 0.9rem;
+}
+
+.demo-copy-tight {
+  margin-top: 0;
+}
+
+.demo-state-label {
+  display: block;
+  margin: 0.8rem 0 0;
+}
+
+.demo-task-counter {
+  display: block;
+  margin: 0.75rem 0 0;
+}
+
+.demo-copy-compact {
+  margin: 0 0 1rem;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.demo-spaced {
+  margin-top: 1.25rem;
+}
+
+.demo-form,
+.demo-results-grid {
+  display: grid;
+}
+
+.demo-form {
+  gap: 0.85rem;
+}
+
+.demo-fieldset {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+}
+
+.demo-legend {
+  padding: 0 0.4rem;
+  font-weight: 700;
+}
+
+.demo-label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.demo-input,
+.demo-select {
+  width: 100%;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+}
+
+.demo-input-search {
+  min-width: 240px;
+  flex: 1;
+}
+
+.demo-controls {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.demo-summary {
+  margin-top: 1rem;
+  padding: 0.85rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  background: var(--bg-surface);
+}
+
+.demo-summary-title {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.demo-summary p {
+  margin: 0.65rem 0 0;
+  font-size: 0.92rem;
+}
+
+.demo-label-inline {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.demo-output {
+  font-size: 0.88rem;
+  color: var(--success);
+  font-weight: 600;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.tier-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.4rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.tier-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--accent);
+}
+
+.tier-card.featured {
+  border: 2px solid var(--highlight);
+  background: var(--highlight-soft);
+}
+
+.tier-price {
+  margin: 0.4rem 0;
+  color: var(--text-primary);
+  font-size: 1.75rem;
+  font-weight: 800;
+}
+
+.tier-title {
+  margin-top: 0.6rem;
+}
+
+.tier-badge {
+  align-self: flex-start;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: var(--highlight);
+  color: var(--highlight-text);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.tech-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.9rem;
+}
+
+.tech-card {
+  padding: 1rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+}
+
+.tech-card h3 {
+  margin: 0.5rem 0 0.35rem;
+  font-size: 1rem;
+}
+
+.tech-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+}
+
+.empty-results {
+  color: var(--text-muted);
+}
+
+.bootstrap-demo-page main.container {
+  display: block;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.bootstrap-demo-page .container {
+  display: block;
+}
+
+.bootstrap-demo-page {
+  --bs-primary: #2857cd;
+  --bs-primary-rgb: 40, 87, 205;
+  --bs-primary-bg-subtle: var(--accent-tint);
+  --bs-primary-text-emphasis: var(--accent);
+  --bs-body-bg: var(--bg-page);
+  --bs-body-color: var(--text-primary);
+  --bs-secondary-color: var(--text-secondary);
+  --bs-secondary-color-rgb: 75, 75, 75;
+  --bs-secondary-bg: var(--bg-subtle);
+  --bs-tertiary-bg: var(--bg-subtle);
+  --bs-border-color: var(--border-subtle);
+  --bs-card-bg: var(--bg-surface);
+  --bs-accordion-bg: var(--bg-surface);
+  --bs-accordion-color: var(--text-primary);
+  --bs-accordion-btn-bg: var(--bg-surface);
+  --bs-accordion-btn-color: var(--text-primary);
+  --bs-accordion-active-bg: var(--accent-tint);
+  --bs-accordion-active-color: var(--text-primary);
+  --bs-link-color: var(--accent);
+  --bs-link-hover-color: var(--accent-hover);
+}
+
+.bootstrap-demo-page > header.bg-primary {
+  border-bottom: 4px solid var(--highlight);
+  background-color: var(--bg-surface) !important;
+  background-image: var(--paper-lines);
+  background-size: 100% 32px;
+  color: var(--text-primary) !important;
+}
+
+.bootstrap-demo-page > header .badge {
+  background-color: var(--highlight);
+  color: var(--highlight-text);
+}
+
+.bootstrap-demo-page > header .btn-light {
+  border-color: var(--highlight);
+  background: var(--highlight);
+  color: var(--highlight-text);
+}
+
+.bootstrap-demo-page .alert-info {
+  --bs-alert-bg: var(--mint-soft);
+  --bs-alert-color: var(--text-primary);
+  --bs-alert-border-color: var(--border-subtle);
+}
+
+.bootstrap-demo-page .bg-primary-subtle {
+  color: var(--accent) !important;
+}
+
+.bootstrap-demo-page .navbar {
+  background-color: var(--bg-dark) !important;
+}
+
+.bootstrap-demo-page .navbar .navbar-brand,
+.bootstrap-demo-page .navbar .nav-link {
+  color: #ffffff;
+}
+
+.bootstrap-demo-page .navbar .nav-link:hover,
+.bootstrap-demo-page .navbar .nav-link.active {
+  color: var(--highlight);
+}
+
+.bootstrap-demo-page .navbar .btn-outline-light {
+  border-color: #ffffff;
+  background: transparent;
+  color: #ffffff;
+}
+
+.bootstrap-demo-page .navbar .btn-outline-light:hover {
+  border-color: var(--highlight);
+  background: var(--highlight);
+  color: var(--highlight-text);
+}
+
+.bootstrap-demo-page .modal-content {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+}
+
+.bootstrap-demo-page .card {
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+}
+
+.bootstrap-demo-page .modal-header,
+.bootstrap-demo-page .modal-footer {
+  border-color: var(--border-subtle);
+}
+
+.bootstrap-demo-page[data-theme="dark"] {
+  --bs-primary: #2857cd;
+  --bs-primary-rgb: 40, 87, 205;
+  --bs-secondary-color-rgb: 211, 208, 200;
+}
+
+.bootstrap-demo-page .navbar > .container {
+  display: flex;
+  padding: 0 1.5rem;
+}
+
+.bootstrap-demo-page .fallback-banner {
+  font-size: 0.85rem;
+}
+
+@media (max-width: 600px) {
+  .demo-input-search {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .bootstrap-demo-page main.container {
+    padding-inline: 1rem;
+  }
+}

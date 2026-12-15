@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML5 Semantic Structure &amp; Native Validation Demo | CET138</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/demos.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">CET138</span>
+        <span>&larr; Back to Main ePortfolio</span>
+      </a>
+      <span class="demo-tag">Working Demo: Section 2 (HTML5)</span>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark theme"
+        aria-pressed="false">
+        <span aria-hidden="true">☾</span>
+        <span class="theme-toggle-label">Night mode</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="topic-section">
+      <header class="section-header">
+        <div>
+          <span class="section-number">Standalone Working Example</span>
+          <h1>Semantic HTML5 Document &amp; Native Form Validation</h1>
+        </div>
+      </header>
+
+      <div class="two-col">
+        <section class="concept-block">
+          <h2>What This Page Demonstrates</h2>
+          <p>
+            Instead of relying on generic <code>&lt;div&gt;</code> wrappers, this document uses
+            semantic HTML5 landmarks (<code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>,
+            <code>&lt;article&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;aside&gt;</code>,
+            <code>&lt;details&gt;</code>, and <code>&lt;footer&gt;</code>) so browsers, screen readers,
+            and search engines understand the content hierarchy without extra JavaScript.
+          </p>
+          <ul class="key-points">
+            <li><strong>Explicit Label Association:</strong> Every input uses <code>for</code> and <code>id</code> pairing for keyboard and screen-reader accessibility.</li>
+            <li><strong>Built-in Constraint Validation:</strong> Uses <code>required</code>, <code>type="email"</code>, <code>type="url"</code>, and <code>minlength</code> attributes natively.</li>
+            <li><strong>Zero-JS Disclosure Widget:</strong> Uses <code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code> below for native interactive content toggling.</li>
+          </ul>
+
+          <details class="demo-summary">
+            <summary class="demo-summary-title">View Semantic Tag Checklist (Native &lt;details&gt; Element)</summary>
+            <p>
+              Landmarks used on this page: <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>,
+              <code>&lt;article&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;form&gt;</code>,
+              <code>&lt;fieldset&gt;</code>, <code>&lt;legend&gt;</code>, and <code>&lt;footer&gt;</code>.
+            </p>
+          </details>
+        </section>
+
+        <aside class="demo-box" aria-label="Junior Developer Application Form">
+          <h2>Junior Developer Application Form</h2>
+          <p class="demo-copy demo-copy-small">
+            Submit with empty or malformed fields to observe browser-native HTML5 constraint validation.
+          </p>
+          <form id="html-validation-form" class="demo-form">
+            <fieldset class="demo-fieldset">
+              <legend class="demo-legend">Applicant Details</legend>
+
+              <div>
+                <label for="applicant-name" class="demo-label">Full Name *</label>
+                <input id="applicant-name" class="demo-input" name="name" type="text" required minlength="2" placeholder="Dip Kunwar" />
+              </div>
+
+              <div>
+                <label for="applicant-email" class="demo-label">Email Address *</label>
+                <input id="applicant-email" class="demo-input" name="email" type="email" required placeholder="dip@example.com" />
+              </div>
+
+              <div>
+                <label for="portfolio-url" class="demo-label">Portfolio URL (HTTPS)</label>
+                <input id="portfolio-url" class="demo-input" name="portfolio" type="url" placeholder="https://www.dipkunwar.com.np/" />
+              </div>
+
+              <div>
+                <label for="role-track" class="demo-label">Preferred Track</label>
+                <select id="role-track" class="demo-select" name="track">
+                  <option value="fullstack">Junior Full Stack Developer</option>
+                  <option value="frontend">Frontend Engineer</option>
+                  <option value="backend">Backend API Developer</option>
+                </select>
+              </div>
+            </fieldset>
+
+            <button type="submit" class="btn btn-primary">Validate &amp; Submit Form</button>
+            <output id="form-output" class="demo-output"></output>
+          </form>
+        </aside>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Dip Kunwar</strong> &bull; CET138 Full Stack Development ePortfolio &bull; HTML5 Demonstration</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/html-demo.js"></script>
+</body>
+</html>

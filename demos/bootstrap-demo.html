@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bootstrap 5 Framework Demo | CET138</title>
+  <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/demos.css" />
+</head>
+<body class="bootstrap-demo-page">
+  <!-- Bootstrap Responsive Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">
+        <span class="badge bg-primary me-2">CET138</span> Bootstrap 5 Demo
+      </a>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark theme"
+        aria-pressed="false">
+        <span aria-hidden="true">☾</span>
+        <span class="theme-toggle-label">Night mode</span>
+      </button>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#bootstrapNavbar"
+        aria-controls="bootstrapNavbar"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="bootstrapNavbar">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#grid-demo">12-Column Grid</a></li>
+          <li class="nav-item"><a class="nav-link" href="#components-demo">Cards &amp; Accordion</a></li>
+          <li class="nav-item"><a class="btn btn-outline-light btn-sm ms-lg-3 mt-2 mt-lg-0" href="../index.html">&larr; Main ePortfolio</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="bg-primary text-white py-5">
+    <div class="container">
+      <span class="badge mb-2">Section 4 Working Example</span>
+      <h1 class="display-6 fw-bold">Rapid UI Prototyping with Bootstrap 5.3</h1>
+      <p class="lead mb-4">
+        Demonstrating Bootstrap's 12-column responsive flexbox grid, spacing utilities,
+        accordion collapse, alert feedback, and interactive modal component.
+      </p>
+      <button type="button" class="btn btn-light fw-semibold" data-bs-toggle="modal" data-bs-target="#architectureModal">
+        Launch Interactive Bootstrap Modal
+      </button>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <!-- 1. Responsive 12-Column Grid Demo -->
+    <section id="grid-demo" class="mb-5">
+      <h2 class="h4 fw-bold mb-3">1. Responsive 12-Column Grid Breakpoints</h2>
+      <p class="text-secondary">
+        Resize the browser window to see how <code>col-12 col-md-6 col-lg-4</code> adapts from 1 column on mobile,
+        2 columns on tablets, to 3 columns on desktop screens.
+      </p>
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-body">
+              <span class="badge bg-primary-subtle text-primary mb-2">col-lg-4</span>
+              <h3 class="h5 card-title">Mobile-First Breakpoints</h3>
+              <p class="card-text text-secondary">
+                Bootstrap applies styles mobile-first and scales up using <code>sm</code>, <code>md</code>,
+                <code>lg</code>, <code>xl</code>, and <code>xxl</code> media breakpoints.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-body">
+              <span class="badge bg-success-subtle text-success mb-2">Utility API</span>
+              <h3 class="h5 card-title">Consistent Spacing &amp; Flex</h3>
+              <p class="card-text text-secondary">
+                Utility classes like <code>p-4</code>, <code>mb-3</code>, <code>d-flex</code>, and
+                <code>justify-content-between</code> eliminate repetitive custom CSS rules.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-12 col-lg-4">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-body">
+              <span class="badge bg-warning-subtle text-warning-emphasis mb-2">Data Attributes</span>
+              <h3 class="h5 card-title">Zero-Custom-JS Plugins</h3>
+              <p class="card-text text-secondary">
+                Components like Modals, Navbars, and Accordions work declaratively via
+                <code>data-bs-toggle</code> and <code>data-bs-target</code> attributes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Interactive Accordion & Alert -->
+    <section id="components-demo">
+      <h2 class="h4 fw-bold mb-3">2. Interactive Accordion &amp; Alert Components</h2>
+      <div class="alert alert-info d-flex align-items-center" role="alert">
+        <div>
+          <strong>Framework Insight:</strong> Bootstrap 5 removed jQuery in favour of vanilla ES6 JavaScript
+          and CSS custom properties (<code>--bs-primary</code>, <code>--bs-body-bg</code>) for lighter bundles.
+        </div>
+      </div>
+
+      <div class="accordion shadow-sm" id="bootstrapAccordion">
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true">
+              Why use Bootstrap in Full Stack Development?
+            </button>
+          </h3>
+          <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#bootstrapAccordion">
+            <div class="accordion-body text-secondary">
+              It accelerates MVP and dashboard development by providing battle-tested, accessible UI primitives
+              so developers can focus on backend APIs, database modelling, and core business logic.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false">
+              Trade-offs vs. Custom CSS
+            </button>
+          </h3>
+          <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#bootstrapAccordion">
+            <div class="accordion-body text-secondary">
+              While Bootstrap guarantees rapid consistency, default themes can look uniform unless customised via
+              Sass variables or CSS custom properties, and unused styles should be purged in production.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bootstrap Modal -->
+  <div class="modal fade" id="architectureModal" tabindex="-1" aria-labelledby="architectureModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="architectureModalLabel">Bootstrap 5 Modal Component</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-secondary">
+          This modal dialog manages focus trapping, backdrop dismissal, and Escape-key closing automatically
+          through Bootstrap's JavaScript bundle.
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <a href="../index.html" class="btn btn-primary">Return to Portfolio</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-secondary text-center py-4 mt-5">
+    <div class="container">
+      <small><strong class="text-white">Dip Kunwar</strong> &bull; CET138 Full Stack Development ePortfolio &bull; Bootstrap 5.3 Demonstration</small>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../vendor/bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>

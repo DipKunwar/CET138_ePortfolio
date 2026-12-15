@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML, CSS &amp; JavaScript Playground | CET138</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/demos.css" />
+  <link rel="stylesheet" href="../css/playground.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">CET138</span>
+        <span>&larr; Back to Main ePortfolio</span>
+      </a>
+      <span class="demo-tag">Interactive Code Playground</span>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark theme"
+        aria-pressed="false">
+        <span aria-hidden="true">☾</span>
+        <span class="theme-toggle-label">Night mode</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="topic-section">
+      <div class="section-header">
+        <div>
+          <span class="section-number">HTML + CSS + JavaScript</span>
+          <h1>Code Playground</h1>
+        </div>
+        <div class="playground-actions">
+          <button id="run-code" class="btn btn-primary" type="button">Run code</button>
+          <button id="reset-code" class="btn btn-secondary" type="button">Reset example</button>
+        </div>
+      </div>
+
+      <p class="playground-description">
+        Edit the three files below and run them to see your changes. The preview runs in an isolated
+        browser frame and cannot access this page.
+      </p>
+
+      <div class="playground-workspace">
+        <div class="playground-editors" aria-label="Code editors">
+          <div class="code-editor">
+            <label class="code-editor-label" for="html-code">HTML</label>
+            <textarea id="html-code" spellcheck="false" autocapitalize="off" autocomplete="off"
+              aria-label="HTML code editor"></textarea>
+          </div>
+          <div class="code-editor">
+            <label class="code-editor-label" for="css-code">CSS</label>
+            <textarea id="css-code" spellcheck="false" autocapitalize="off" autocomplete="off"
+              aria-label="CSS code editor"></textarea>
+          </div>
+          <div class="code-editor">
+            <label class="code-editor-label" for="js-code">JavaScript</label>
+            <textarea id="js-code" spellcheck="false" autocapitalize="off" autocomplete="off"
+              aria-label="JavaScript code editor"></textarea>
+          </div>
+        </div>
+
+        <div class="preview-header">
+          <h2>Live preview</h2>
+          <p id="preview-status" role="status" aria-live="polite">Ready to run.</p>
+        </div>
+        <iframe id="preview-frame" title="Code output preview" sandbox="allow-scripts"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Dip Kunwar</strong> &bull; CET138 Full Stack Development ePortfolio &bull; HTML, CSS &amp; JavaScript Playground</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/playground.js"></script>
+</body>
+</html>

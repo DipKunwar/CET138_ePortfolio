@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS3 Grid, Flexbox &amp; Responsive Design Demo | CET138</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/demos.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">CET138</span>
+        <span>&larr; Back to Main ePortfolio</span>
+      </a>
+      <span class="demo-tag">Working Demo: Section 3 (CSS3)</span>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark theme"
+        aria-pressed="false">
+        <span aria-hidden="true">☾</span>
+        <span class="theme-toggle-label">Night mode</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="topic-section">
+      <div class="section-header">
+        <div>
+          <span class="section-number">Standalone Working Example</span>
+          <h1>Modern CSS3: Intrinsic Grid, Flexbox Cards &amp; Hover Transitions</h1>
+        </div>
+      </div>
+
+      <p class="demo-copy demo-copy-medium">
+        This page demonstrates responsive layout engineering without media-query clutter. The card
+        container uses <code>grid-template-columns: repeat(auto-fit, minmax(220px, 1fr))</code> to
+        automatically reflow columns across mobile, tablet, and desktop viewports, while each card
+        uses <code>display: flex; flex-direction: column; justify-content: space-between</code> to
+        align action buttons cleanly along the bottom edge.
+        Try resizing the browser and hovering over the cards: the reflow demonstrates intrinsic CSS
+        Grid sizing, while the lift effect demonstrates a CSS transition.
+      </p>
+
+      <div class="pricing-grid">
+        <div class="tier-card">
+          <div>
+            <h3>Frontend Layer</h3>
+            <div class="tier-price">HTML + CSS</div>
+            <p class="demo-copy demo-copy-small">
+              Semantic document structure, CSS custom properties, Flexbox alignment, and fluid typography.
+            </p>
+          </div>
+          <a href="../index.html#css" class="btn btn-secondary">Inspect CSS Notes</a>
+        </div>
+
+        <div class="tier-card featured">
+          <div>
+            <span class="tier-badge">Core Full Stack</span>
+            <h3 class="tier-title">Interactive Web App</h3>
+            <div class="tier-price">JS + APIs</div>
+            <p class="demo-copy demo-copy-small">
+              Event-driven DOM updates, asynchronous Fetch requests, and structured JSON state management.
+            </p>
+          </div>
+          <a href="../index.html#javascript" class="btn btn-primary">Inspect JS Demo</a>
+        </div>
+
+        <div class="tier-card">
+          <div>
+            <h3>Persistence Layer</h3>
+            <div class="tier-price">Server + DB</div>
+            <p class="demo-copy demo-copy-small">
+              RESTful endpoints, authentication middleware, and relational database schemas.
+            </p>
+          </div>
+          <a href="../index.html#fullstack" class="btn btn-secondary">Inspect Architecture</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Dip Kunwar</strong> &bull; CET138 Full Stack Development ePortfolio &bull; CSS3 Demonstration</p>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>

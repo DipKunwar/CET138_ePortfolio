@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript ES6+ DOM, State &amp; Async Demo | CET138</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/demos.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">CET138</span>
+        <span>&larr; Back to Main ePortfolio</span>
+      </a>
+      <span class="demo-tag">Working Demo: Section 5 (JavaScript)</span>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark theme"
+        aria-pressed="false">
+        <span aria-hidden="true">☾</span>
+        <span class="theme-toggle-label">Night mode</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="topic-section">
+      <div class="section-header">
+        <div>
+          <span class="section-number">Standalone Working Example</span>
+          <h1>JavaScript ES6+: Live Search, Filtering &amp; Simulated Async API</h1>
+        </div>
+        <a href="playground.html" class="btn btn-secondary">Open HTML/CSS/JS Playground</a>
+      </div>
+
+      <p class="demo-copy demo-copy-wide">
+        This interactive demo showcases core client-side JavaScript capabilities used in full stack
+        applications: array methods (<code>.filter()</code>, <code>.map()</code>), real-time
+        <code>input</code> event listeners, asynchronous <code>Promise</code>/<code>async-await</code>
+        data fetching, and dynamic DOM rendering.
+      </p>
+      <p class="demo-copy demo-copy-wide">
+        Try searching for <code>Node</code>, choose a stack layer, then refresh the data. Filtering and
+        results update without a page reload; the refresh is a simulated API delay, not a network call.
+      </p>
+
+      <div class="demo-box demo-spaced">
+        <div class="demo-toolbar">
+          <div class="demo-controls">
+            <input
+              id="tech-search"
+              class="demo-input demo-input-search"
+              type="search"
+              placeholder="Search technologies (e.g., Node, SQL, DOM)..."
+            />
+            <select
+              id="layer-filter"
+              class="demo-select"
+            >
+              <option value="ALL">All Stack Layers</option>
+              <option value="Frontend">Frontend</option>
+              <option value="Backend">Backend</option>
+              <option value="Database">Database</option>
+            </select>
+          </div>
+          <button id="simulate-fetch-btn" type="button" class="btn btn-primary">
+            Simulate Async API Refresh
+          </button>
+        </div>
+
+        <p id="api-status" class="demo-copy-compact">
+          Status: Loaded 6 full stack modules from local state.
+        </p>
+
+        <div id="tech-results" class="tech-results"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Dip Kunwar</strong> &bull; CET138 Full Stack Development ePortfolio &bull; JavaScript Demonstration</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/javascript-demo.js"></script>
+</body>
+</html>
