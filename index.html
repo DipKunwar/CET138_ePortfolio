@@ -62,6 +62,7 @@
         <h2>Portfolio Metadata</h2>
         <ul class="meta-list">
           <li><span class="meta-label">Candidate</span><span class="meta-value">Dip Kunwar</span></li>
+          <li><span class="meta-label">Student Number</span><span class="meta-value">250972548</span></li>
           <li><span class="meta-label">Programme</span><span class="meta-value">BSc.IT (University of Sunderland)</span>
           </li>
           <li><span class="meta-label">Institution</span><span class="meta-value">ISMT College</span></li>
@@ -322,8 +323,10 @@ const response = await fetch('/api/projects', {
           <span class="section-number">Section 05 of 05</span>
           <h2>JavaScript (ES6+ Client Interactivity)</h2>
         </div>
-        <a href="demos/javascript-demo.html" class="btn btn-primary">Open Full JS Filter &amp; Async Demo &rarr;</a>
-        <a href="demos/playground.html" class="btn btn-secondary">Open HTML/CSS/JS Playground &rarr;</a>
+        <div class="section-actions">
+          <a href="demos/javascript-demo.html" class="btn btn-primary">Open Full JS Filter &amp; Async Demo &rarr;</a>
+          <a href="demos/playground.html" class="btn btn-secondary">Open HTML/CSS/JS Playground &rarr;</a>
+        </div>
       </div>
 
       <div class="two-col">
@@ -350,9 +353,15 @@ const response = await fetch('/api/projects', {
             <h3>Interactive Sprint Task Tracker</h3>
             <span class="demo-tag">Live JS State</span>
           </div>
+          <p class="demo-copy demo-copy-small task-explanation">
+            This tracker demonstrates client-side state management, event listeners, dynamic DOM rendering,
+            and progress calculation. The <a href="demos/javascript-demo.html">JavaScript demo page</a>
+            extends this with live search, filtering, and simulated <code>async/await</code> API calls.
+          </p>
 
           <form id="js-task-form" class="js-input-row">
-            <input id="js-task-input" type="text" placeholder="Add a learning milestone..." required />
+            <input id="js-task-input" type="text" placeholder="Add a learning milestone..."
+              aria-label="New learning milestone" required />
             <select id="js-task-category" aria-label="Technology category">
               <option value="Full Stack">Full Stack</option>
               <option value="HTML">HTML</option>
@@ -362,6 +371,19 @@ const response = await fetch('/api/projects', {
             </select>
             <button type="submit" class="btn btn-primary">Add</button>
           </form>
+
+          <div class="task-toolbar">
+            <label class="task-filter-label" for="js-task-filter">Show category</label>
+            <select id="js-task-filter" class="task-filter" aria-label="Filter tasks by category">
+              <option value="ALL">All categories</option>
+              <option value="Full Stack">Full Stack</option>
+              <option value="HTML">HTML</option>
+              <option value="CSS">CSS</option>
+              <option value="Bootstrap">Bootstrap</option>
+              <option value="JavaScript">JavaScript</option>
+            </select>
+            <button id="js-task-clear" class="btn btn-secondary task-clear" type="button">Clear completed</button>
+          </div>
 
           <ul id="js-task-list" class="task-list"></ul>
           <div class="task-progress" role="progressbar" aria-label="Learning milestones completed" aria-valuemin="0"

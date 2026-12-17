@@ -270,6 +270,8 @@ function initTaskManager() {
   const form = document.getElementById("js-task-form");
   const input = document.getElementById("js-task-input");
   const categorySelect = document.getElementById("js-task-category");
+  const categoryFilter = document.getElementById("js-task-filter");
+  const clearButton = document.getElementById("js-task-clear");
   const list = document.getElementById("js-task-list");
   const counterEl = document.getElementById("js-task-counter");
   const progressBar = document.getElementById("task-progress-bar");
@@ -284,9 +286,16 @@ function initTaskManager() {
     { id: 3, text: "Test Bootstrap 5 modal & grid breakpoints", category: "Bootstrap", done: false }
   ];
 
-  function renderTasks() {
-    list.innerHTML = "";
-    tasks.forEach((task) => {
+  let nextTaskId = Math.max(...tasks.map((task) => task.id)) + 1;
+
+  function renderTasks(statusMessage = "") {
+    list.replaceChildren();
+    const selectedCategory = categoryFilter ? categoryFilter.value : "ALL";
+    const visibleTasks = tasks.filter((task) =>
+      selectedCategory === "ALL" || task.category === selectedCategory
+    );
+
+    visibleTasks.forEach((task) => {
       const li = document.createElement("li");
       li.className = `task-item ${task.done ? "done" : ""}`;
 
@@ -295,10 +304,13 @@ function initTaskManager() {
 
       const checkbox = document.createElement("input");
       checkbox.type = "checkbox";
+      checkbox.className = "task-checkbox";
       checkbox.checked = task.done;
-      checkbox.setAttribute("aria-label", `Mark ${task.text} complete`);
+      checkbox.setAttribute("aria-label", `Mark "${task.text}" as complete`);
       checkbox.addEventListener("change", () => {
-        task.done = checkbox.checked;
+        tasks = tasks.map((currentTask) =>
+          currentTask.id === task.id ? { ...currentTask, done: checkbox.checked } : currentTask
+        );
         renderTasks();
       });
 
@@ -316,14 +328,24 @@ function initTaskManager() {
       delBtn.type = "button";
       delBtn.className = "btn btn-secondary task-remove";
       delBtn.textContent = "Remove";
+      delBtn.setAttribute("aria-label", `Remove "${task.text}"`);
       delBtn.addEventListener("click", () => {
         tasks = tasks.filter((t) => t.id !== task.id);
-        renderTasks();
+        renderTasks("Milestone removed.");
       });
 
       li.append(leftDiv, delBtn);
       list.appendChild(li);
     });
+
+    if (visibleTasks.length === 0) {
+      const emptyItem = document.createElement("li");
+      emptyItem.className = "task-empty";
+      emptyItem.textContent = tasks.length
+        ? "No milestones match this category."
+        : "No milestones yet. Add one above to get started.";
+      list.appendChild(emptyItem);
+    }
 
     const remaining = tasks.filter((t) => !t.done).length;
     counterEl.textContent = `${tasks.length} total tasks • ${remaining} remaining`;
@@ -331,11 +353,25 @@ function initTaskManager() {
     const progress = tasks.length ? Math.round((completed / tasks.length) * 100) : 0;
     if (progressBar) progressBar.style.width = `${progress}%`;
     if (progressTrack) progressTrack.setAttribute("aria-valuenow", String(progress));
+    if (clearButton) clearButton.disabled = completed === 0;
     if (feedbackEl) {
       feedbackEl.textContent = tasks.length > 0 && remaining === 0
         ? "🎉 All milestones complete — look at you go!"
-        : "";
+        : statusMessage;
     }
+  }
+
+  if (categoryFilter) {
+    categoryFilter.addEventListener("change", () => renderTasks());
+  }
+
+  if (clearButton) {
+    clearButton.addEventListener("click", () => {
+      const completed = tasks.filter((task) => task.done).length;
+      if (completed === 0) return;
+      tasks = tasks.filter((task) => !task.done);
+      renderTasks("Completed milestones cleared.");
+    });
   }
 
   form.addEventListener("submit", (e) => {
@@ -343,19 +379,15 @@ function initTaskManager() {
     const text = input.value.trim();
     if (!text) return;
 
-    tasks.push({
-      id: Date.now(),
+    tasks = [...tasks, {
+      id: nextTaskId++,
       text,
-      category: categorySelect.value,
+      category: categorySelect ? categorySelect.value : "Full Stack",
       done: false
-    });
+    }];
 
     input.value = "";
-    if (feedbackEl) feedbackEl.textContent = "Milestone added — one step closer!";
-    renderTasks();
-    if (feedbackEl && tasks.some((task) => !task.done)) {
-      feedbackEl.textContent = "Milestone added — one step closer!";
-    }
+    renderTasks("Milestone added — one step closer!");
     input.focus();
   });
 

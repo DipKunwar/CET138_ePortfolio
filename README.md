@@ -8,7 +8,7 @@
 - `index.html` — Main ePortfolio landing page covering all 5 required sections with embedded interactive demos and technical explanations.
 - `css/style.css` — Shared responsive stylesheet and light/dark theme tokens.
 - `css/demos.css` — Styles for the standalone demos, including dark-mode-aware demo components.
-- `js/main.js` — Shared theme switcher and vanilla ES6+ JavaScript powering the interactive Full Stack Architecture Explorer, CSS Playground, and Sprint Task Tracker.
+- `js/main.js` — Shared theme switcher and vanilla ES6+ JavaScript powering the interactive Full Stack Architecture Explorer, CSS Playground, and Sprint Task Tracker with immutable task updates, category filtering, and progress tracking.
 - `js/html-demo.js` — Form submission behavior for the standalone HTML5 demo.
 - `js/javascript-demo.js` — Search, filtering, and simulated API behavior for the standalone JavaScript demo.
 - `js/playground.js` — HTML/CSS/JavaScript editor, preview runner, and reset behavior for the sandboxed code playground.
