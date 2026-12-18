@@ -3,6 +3,7 @@
 - **Student:** Dip Kunwar
 - **Programme:** BSc.IT — ISMT College (University of Sunderland)
 - **Module:** CET138 Full Stack Development
+- **Website Link:** (https://dipkunwar.github.io/CET138_ePortfolio/)
 
 ## Project Structure
 - `index.html` — Main ePortfolio landing page covering all 5 required sections with embedded interactive demos and technical explanations.
